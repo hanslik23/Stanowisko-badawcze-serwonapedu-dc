@@ -1,0 +1,22 @@
+# MATLAB
+*.mat
+*.asv
+*.autosave
+
+# Qt / C++ build artifacts
+build*/
+*.o
+*.obj
+*.exe
+*.user
+*.pro.user*
+.qtc_clangd/
+
+# ESP32 / Arduino / PlatformIO
+.pio/
+.vscode/
+build/
+
+# System
+.DS_Store
+Thumbs.db
