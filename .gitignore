@@ -1,10 +1,14 @@
-# MATLAB
+# MATLAB / Simulink
 *.mat
 *.asv
 *.autosave
+*.slxc
+slprj/
 
-# Qt / C++ build artifacts
+# Qt / C++ / CMake
 build*/
+cmake-build-*/
+CMakeUserPresets.json
 *.o
 *.obj
 *.exe
@@ -12,11 +16,25 @@ build*/
 *.pro.user*
 .qtc_clangd/
 
-# ESP32 / Arduino / PlatformIO
+# Python / Qt (PySide6)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ESP32 / Arduino / PlatformIO / VS Code
 .pio/
 .vscode/
-build/
+
+# KiCad (kopie zapasowe i pliki blokad)
+*-backups/
+*.bak
+*.lck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
 
 # System
 .DS_Store
 Thumbs.db
+desktop.ini
